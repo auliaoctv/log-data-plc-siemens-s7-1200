@@ -37,10 +37,10 @@ namespace distributed_control_system
         }
         private void CheckPLCStatus(string pIPAddress)
         {
-            PLCReadIO lReadIO = new PLCReadIO();
+            PLCReadWriteIO lReadIO = new PLCReadWriteIO();
             if (lReadIO.HasConnect(pIPAddress))
             {
-                lReadIO.ReadData(pIPAddress);
+                lReadIO.DigitalReadData(pIPAddress, "DB1.DBX0.0"); //HARDCODE
                 LBL_CONNECTED.Text = "Connected to PLC";
                 LBL_CONNECTED.BackColor = Color.Green;
                 LBL_CONNECTED.ForeColor = Color.White;

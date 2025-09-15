@@ -275,6 +275,32 @@
           }
         }
       },
+      "S7netplus/0.20.0": {
+        "type": "package",
+        "compile": {
+          "lib/net7.0/S7.Net.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net7.0/S7.Net.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Sharp7/1.1.84": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/Sharp7.dll": {
+            "related": ".pdb"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/Sharp7.dll": {
+            "related": ".pdb"
+          }
+        }
+      },
       "System.Configuration.ConfigurationManager/9.0.9": {
         "type": "package",
         "dependencies": {
@@ -893,6 +919,46 @@
         "postgresql.png"
       ]
     },
+    "S7netplus/0.20.0": {
+      "sha512": "XAubZ076bhWHQZlnBkzwQO4WxqF5ofwhrkDxfBhGbeD1JC1jBDn3EbWIqMLW6+G0RsxzxirSjLERCQZPfjwGdw==",
+      "type": "package",
+      "path": "s7netplus/0.20.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net452/S7.Net.dll",
+        "lib/net452/S7.Net.xml",
+        "lib/net462/S7.Net.dll",
+        "lib/net462/S7.Net.xml",
+        "lib/net5.0/S7.Net.dll",
+        "lib/net5.0/S7.Net.xml",
+        "lib/net6.0/S7.Net.dll",
+        "lib/net6.0/S7.Net.xml",
+        "lib/net7.0/S7.Net.dll",
+        "lib/net7.0/S7.Net.xml",
+        "lib/netstandard1.3/S7.Net.dll",
+        "lib/netstandard1.3/S7.Net.xml",
+        "lib/netstandard2.0/S7.Net.dll",
+        "lib/netstandard2.0/S7.Net.xml",
+        "s7netplus.0.20.0.nupkg.sha512",
+        "s7netplus.nuspec"
+      ]
+    },
+    "Sharp7/1.1.84": {
+      "sha512": "UgclK+VLmrUhyqAeEj7iQysB6K5q1T9fxYGPn3in+Ky+jya4rOHzNgr+9aOh7bSbAwWMgg+HfNBjNG+80RQ+BA==",
+      "type": "package",
+      "path": "sharp7/1.1.84",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "lib/net40/Sharp7.dll",
+        "lib/net40/Sharp7.pdb",
+        "lib/netstandard2.0/Sharp7.dll",
+        "lib/netstandard2.0/Sharp7.pdb",
+        "sharp7.1.1.84.nupkg.sha512",
+        "sharp7.nuspec"
+      ]
+    },
     "System.Configuration.ConfigurationManager/9.0.9": {
       "sha512": "Q1LknxnRmmsUXt/ElBp739Gexppy0HeDYxvExpJq09jAYhpTHRRRkZIwfNKfM4BGRlFzRDVdnerZawxoE8naMg==",
       "type": "package",
@@ -1059,6 +1125,8 @@
   "projectFileDependencyGroups": {
     "net8.0-windows7.0": [
       "Microsoft.CSharp >= 4.7.0",
+      "S7netplus >= 0.20.0",
+      "Sharp7 >= 1.1.84",
       "System.Data.DataSetExtensions >= 4.5.0",
       "distributed_control_system.business_accesss >= 1.0.0"
     ]
@@ -1120,6 +1188,14 @@
           "Microsoft.CSharp": {
             "target": "Package",
             "version": "[4.7.0, )"
+          },
+          "S7netplus": {
+            "target": "Package",
+            "version": "[0.20.0, )"
+          },
+          "Sharp7": {
+            "target": "Package",
+            "version": "[1.1.84, )"
           },
           "System.Data.DataSetExtensions": {
             "target": "Package",

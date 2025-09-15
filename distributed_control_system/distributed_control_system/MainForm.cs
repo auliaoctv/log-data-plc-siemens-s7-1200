@@ -8,6 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using BussinessAccess;
+using distributed_control_system.Class;
 using distributed_control_system.Forms;
 
 namespace distributed_control_system
@@ -32,6 +33,24 @@ namespace distributed_control_system
         {
             string lParam = GetParameters();
             LBL_STATUS.Text = _dcsBA.InsertLogPLC(lParam);
+            CheckPLCStatus("192.168.1.2"); //HARDCODE
+        }
+        private void CheckPLCStatus(string pIPAddress)
+        {
+            PLCReadIO lReadIO = new PLCReadIO();
+            if (lReadIO.HasConnect(pIPAddress))
+            {
+                lReadIO.ReadData(pIPAddress);
+                LBL_CONNECTED.Text = "Connected to PLC";
+                LBL_CONNECTED.BackColor = Color.Green;
+                LBL_CONNECTED.ForeColor = Color.White;
+            }
+            else
+            {
+                LBL_CONNECTED.Text = "Disconnected from PLC";
+                LBL_CONNECTED.ForeColor = Color.White;
+                LBL_CONNECTED.BackColor = Color.Red;
+            }
         }
         private string GetParameters()
         {

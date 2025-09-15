@@ -8,6 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using BussinessAccess;
+using distributed_control_system.Forms;
 
 namespace distributed_control_system
 {
@@ -42,6 +43,28 @@ namespace distributed_control_system
                 remark varchar(500) := '{remark}';
                 ";
             return lReturn;
+        }
+        private void LBL_HISTORY_Click(object sender, EventArgs e)
+        {
+            ShowActiveForm<History>("History");
+        }
+        public void ShowActiveForm<T>(string pFormName) where T : Form, new()
+        {
+            foreach (Form lChild in this.MdiChildren)
+            {
+                if (lChild.Name == pFormName)
+                {
+                    lChild.Activate();
+                    return;
+                }
+            }
+            T lNewForm = new T
+            {
+                MdiParent = this,
+                Name = pFormName,
+                Text = pFormName
+            };
+            lNewForm.Show();
         }
     }
 }

@@ -33,7 +33,10 @@
             toolStrip1 = new System.Windows.Forms.ToolStrip();
             toolStripLabel1 = new System.Windows.Forms.ToolStripLabel();
             LBL_STATUS = new System.Windows.Forms.ToolStripLabel();
+            menuStrip1 = new System.Windows.Forms.MenuStrip();
+            LBL_HISTORY = new System.Windows.Forms.ToolStripMenuItem();
             toolStrip1.SuspendLayout();
+            menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // tmrLoop
@@ -45,9 +48,9 @@
             // 
             toolStrip1.Dock = System.Windows.Forms.DockStyle.Bottom;
             toolStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { toolStripLabel1, LBL_STATUS });
-            toolStrip1.Location = new System.Drawing.Point(0, 140);
+            toolStrip1.Location = new System.Drawing.Point(0, 491);
             toolStrip1.Name = "toolStrip1";
-            toolStrip1.Size = new System.Drawing.Size(933, 25);
+            toolStrip1.Size = new System.Drawing.Size(959, 25);
             toolStrip1.TabIndex = 0;
             toolStrip1.Text = "toolStrip1";
             // 
@@ -62,18 +65,39 @@
             LBL_STATUS.Name = "LBL_STATUS";
             LBL_STATUS.Size = new System.Drawing.Size(0, 22);
             // 
+            // menuStrip1
+            // 
+            menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { LBL_HISTORY });
+            menuStrip1.Location = new System.Drawing.Point(0, 0);
+            menuStrip1.Name = "menuStrip1";
+            menuStrip1.Size = new System.Drawing.Size(959, 24);
+            menuStrip1.TabIndex = 1;
+            menuStrip1.Text = "menuStrip1";
+            // 
+            // LBL_HISTORY
+            // 
+            LBL_HISTORY.Name = "LBL_HISTORY";
+            LBL_HISTORY.Size = new System.Drawing.Size(57, 20);
+            LBL_HISTORY.Text = "History";
+            LBL_HISTORY.Click += LBL_HISTORY_Click;
+            // 
             // MainForm
             // 
             AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            ClientSize = new System.Drawing.Size(933, 165);
+            ClientSize = new System.Drawing.Size(959, 516);
             Controls.Add(toolStrip1);
+            Controls.Add(menuStrip1);
+            IsMdiContainer = true;
+            MainMenuStrip = menuStrip1;
             Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             Name = "MainForm";
             Text = "Main Form";
             Load += MainForm_Load;
             toolStrip1.ResumeLayout(false);
             toolStrip1.PerformLayout();
+            menuStrip1.ResumeLayout(false);
+            menuStrip1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
 
@@ -85,6 +109,8 @@
         private System.Windows.Forms.ToolStrip toolStrip1;
         private System.Windows.Forms.ToolStripLabel toolStripLabel1;
         private System.Windows.Forms.ToolStripLabel LBL_STATUS;
+        private System.Windows.Forms.MenuStrip menuStrip1;
+        private System.Windows.Forms.ToolStripMenuItem LBL_HISTORY;
     }
 }
 

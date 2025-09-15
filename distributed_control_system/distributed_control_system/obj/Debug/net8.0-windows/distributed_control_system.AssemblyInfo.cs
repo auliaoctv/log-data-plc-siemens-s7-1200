@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("distributed_control_system")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+512683bb3b6f04a03d4f0780c92e3775007d9270")]
 [assembly: System.Reflection.AssemblyProductAttribute("distributed_control_system")]
 [assembly: System.Reflection.AssemblyTitleAttribute("distributed_control_system")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

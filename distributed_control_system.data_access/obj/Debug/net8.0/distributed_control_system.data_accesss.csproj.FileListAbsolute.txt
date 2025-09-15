@@ -1,0 +1,16 @@
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\bin\Debug\net8.0\distributed_control_system.data_accesss.deps.json
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\bin\Debug\net8.0\distributed_control_system.data_accesss.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\bin\Debug\net8.0\distributed_control_system.data_accesss.pdb
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\bin\Debug\net8.0\AS.Framework.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\bin\Debug\net8.0\AS.Framework.pdb
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\obj\Debug\net8.0\distributed_control_system.data_accesss.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\obj\Debug\net8.0\distributed_control_system.data_accesss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\obj\Debug\net8.0\distributed_control_system.data_accesss.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\obj\Debug\net8.0\distributed_control_system.data_accesss.AssemblyInfo.cs
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\obj\Debug\net8.0\distributed_control_system.data_accesss.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\obj\Debug\net8.0\distributed_control_system.data_accesss.sourcelink.json
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\obj\Debug\net8.0\distribu.686C2770.Up2Date
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\obj\Debug\net8.0\distributed_control_system.data_accesss.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\obj\Debug\net8.0\refint\distributed_control_system.data_accesss.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\obj\Debug\net8.0\distributed_control_system.data_accesss.pdb
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system.data_access\obj\Debug\net8.0\ref\distributed_control_system.data_accesss.dll

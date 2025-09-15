@@ -6,6 +6,7 @@ C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.AssemblyInfoInputs.cache
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.AssemblyInfo.cs
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.sourcelink.json
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.dll
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\refint\AS.Framework.dll
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.pdb

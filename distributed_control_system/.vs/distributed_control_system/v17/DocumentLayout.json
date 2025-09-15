@@ -3,22 +3,26 @@
   "WorkspaceRootPath": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D40CE2AD-4896-B377-EA89-73B8454F681E}|..\\distributed_control_system.data_access\\distributed_control_system.data_accesss.csproj|c:\\users\\lenovo\\documents\\_repository\\dcs-sourcecode\\distributed_control_system.data_access\\dcs_da.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AB999BE-A019-C6E8-FB6B-88A72704F4F8}|..\\distributed_control_system.business_access\\distributed_control_system.business_accesss.csproj|c:\\users\\lenovo\\documents\\_repository\\dcs-sourcecode\\distributed_control_system.business_access\\dcs_ba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|c:\\users\\lenovo\\documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\forms\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|solutionrelative:distributed_control_system\\forms\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|c:\\users\\lenovo\\documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\forms\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|solutionrelative:distributed_control_system\\forms\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|c:\\users\\lenovo\\documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|solutionrelative:distributed_control_system\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|c:\\users\\lenovo\\documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|solutionrelative:distributed_control_system\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{41478B6D-D278-7463-1CE2-CF64BA804581}|..\\BussinessAccess\\BussinessAccess.csproj|c:\\users\\lenovo\\documents\\_repository\\dcs-sourcecode\\bussinessaccess\\dcs_ba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E0C1238F-3EC8-20F4-994E-AB5AB921761B}|..\\DataAccess\\DataAccess.csproj|c:\\users\\lenovo\\documents\\_repository\\dcs-sourcecode\\dataaccess\\dcs_da.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|c:\\users\\lenovo\\documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|solutionrelative:distributed_control_system\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{BDB36CEB-AFD2-4C70-A33B-3142EBA3C9B4}|distributed_control_system\\distributed_control_system.csproj|solutionrelative:distributed_control_system\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,43 +32,74 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "App.config",
-              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\App.config",
-              "RelativeDocumentMoniker": "distributed_control_system\\App.config",
-              "ToolTip": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\App.config",
-              "RelativeToolTip": "distributed_control_system\\App.config",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAACkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2025-09-13T14:14:48.685Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DCS_DA.cs",
-              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\DataAccess\\DCS_DA.cs",
-              "RelativeDocumentMoniker": "..\\DataAccess\\DCS_DA.cs",
-              "ToolTip": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\DataAccess\\DCS_DA.cs",
-              "RelativeToolTip": "..\\DataAccess\\DCS_DA.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T13:43:06.144Z"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "DCS_DA.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system.data_access\\DCS_DA.cs",
+              "RelativeDocumentMoniker": "..\\distributed_control_system.data_access\\DCS_DA.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system.data_access\\DCS_DA.cs",
+              "RelativeToolTip": "..\\distributed_control_system.data_access\\DCS_DA.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAlwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T13:15:02.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DCS_BA.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system.business_access\\DCS_BA.cs",
+              "RelativeDocumentMoniker": "..\\distributed_control_system.business_access\\DCS_BA.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system.business_access\\DCS_BA.cs",
+              "RelativeToolTip": "..\\distributed_control_system.business_access\\DCS_BA.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAlwBMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T13:14:09.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "History.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\Forms\\History.cs",
+              "RelativeDocumentMoniker": "distributed_control_system\\Forms\\History.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\Forms\\History.cs",
+              "RelativeToolTip": "distributed_control_system\\Forms\\History.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T13:13:58.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "History.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\Forms\\History.cs",
+              "RelativeDocumentMoniker": "distributed_control_system\\Forms\\History.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\Forms\\History.cs [Design]",
+              "RelativeToolTip": "distributed_control_system\\Forms\\History.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T13:05:35.764Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "MainForm.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\MainForm.cs",
               "RelativeDocumentMoniker": "distributed_control_system\\MainForm.cs",
               "ToolTip": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\MainForm.cs",
               "RelativeToolTip": "distributed_control_system\\MainForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwDAAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T14:08:59.011Z",
+              "WhenOpened": "2025-09-15T13:01:55.218Z",
               "EditorCaption": ""
             },
             {
@@ -76,23 +111,8 @@
               "ToolTip": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\distributed_control_system\\distributed_control_system\\MainForm.cs [Design]",
               "RelativeToolTip": "distributed_control_system\\MainForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T14:08:51.67Z"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DCS_BA.cs",
-              "DocumentMoniker": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\BussinessAccess\\DCS_BA.cs",
-              "RelativeDocumentMoniker": "..\\BussinessAccess\\DCS_BA.cs",
-              "ToolTip": "C:\\Users\\Lenovo\\Documents\\_repository\\dcs-sourcecode\\BussinessAccess\\DCS_BA.cs",
-              "RelativeToolTip": "..\\BussinessAccess\\DCS_BA.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T13:43:10.01Z"
+              "WhenOpened": "2025-09-15T13:00:46.119Z",
+              "EditorCaption": " [Design]"
             }
           ]
         }

@@ -25,12 +25,13 @@ C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\AS.Framework.dll
-C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\BussinessAccess.dll
-C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\DataAccess.dll
-C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\BussinessAccess.pdb
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\distributed_control_system.business_accesss.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\distributed_control_system.data_accesss.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\distributed_control_system.business_accesss.pdb
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\AS.Framework.pdb
-C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\DataAccess.pdb
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\bin\Debug\net8.0-windows\distributed_control_system.data_accesss.pdb
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\distributed_control_system.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\distributed_control_system.Forms.History.resources
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\distributed_control_system.MainForm.resources
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\distributed_control_system.Properties.Resources.resources
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\distributed_control_system.csproj.GenerateResource.cache
@@ -38,6 +39,7 @@ C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\distributed_control_system.AssemblyInfoInputs.cache
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\distributed_control_system.AssemblyInfo.cs
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\distributed_control_system.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\distributed_control_system.sourcelink.json
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\distribu.9BBF004D.Up2Date
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\distributed_control_system.dll
 C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\distributed_control_system\distributed_control_system\obj\Debug\net8.0-windows\refint\distributed_control_system.dll

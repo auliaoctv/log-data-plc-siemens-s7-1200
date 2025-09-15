@@ -1,0 +1,12 @@
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\bin\Debug\net8.0\AS.Framework.deps.json
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\bin\Debug\net8.0\AS.Framework.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\bin\Debug\net8.0\AS.Framework.pdb
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.AssemblyInfo.cs
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\refint\AS.Framework.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\AS.Framework.pdb
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\AS.Framework\obj\Debug\net8.0\ref\AS.Framework.dll

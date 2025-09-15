@@ -1,0 +1,17 @@
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\bin\Debug\net8.0\BussinessAccess.deps.json
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\bin\Debug\net8.0\BussinessAccess.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\bin\Debug\net8.0\BussinessAccess.pdb
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\bin\Debug\net8.0\AS.Framework.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\bin\Debug\net8.0\DataAccess.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\bin\Debug\net8.0\DataAccess.pdb
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\bin\Debug\net8.0\AS.Framework.pdb
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\obj\Debug\net8.0\BussinessAccess.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\obj\Debug\net8.0\BussinessAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\obj\Debug\net8.0\BussinessAccess.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\obj\Debug\net8.0\BussinessAccess.AssemblyInfo.cs
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\obj\Debug\net8.0\BussinessAccess.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\obj\Debug\net8.0\Bussines.8522CDAC.Up2Date
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\obj\Debug\net8.0\BussinessAccess.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\obj\Debug\net8.0\refint\BussinessAccess.dll
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\obj\Debug\net8.0\BussinessAccess.pdb
+C:\Users\Lenovo\Documents\_repository\dcs-sourcecode\BussinessAccess\obj\Debug\net8.0\ref\BussinessAccess.dll
